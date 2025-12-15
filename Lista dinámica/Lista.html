@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lista Tareas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+        <input type="text" id="tarea" placeholder="Escriba su tarea">
+
+        <select id="estado">
+            <option value="pendiente">PENDIENTE</option>
+            <option value="proceso">EN PROCESO</option>
+            <option value="finalizado">FINALIZADO</option>
+        </select>
+        <br>
+        <br>
+        <button onclick="agregarTarea()">Añadir</button>
+
+        <div class="lista" id="listaTareas">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
